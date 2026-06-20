@@ -1,0 +1,92 @@
+PERFORMANCE, UPTIME & SLA POLICY
+==================================
+
+1. UPTIME GUARANTEE
+--------------------
+Our SLA uptime commitments by plan:
+
+  Free Plan       — No uptime SLA. Best effort.
+  Pro Plan        — 99.5% monthly uptime guaranteed.
+  Enterprise Plan — 99.9% monthly uptime guaranteed.
+
+Uptime is measured on a rolling 30-day window and excludes scheduled maintenance windows.
+
+Scheduled maintenance is announced at least 72 hours in advance via:
+  - Email to the registered account owner
+  - Status page: status.example.com
+  - In-app banner notification
+
+2. INCIDENT RESPONSE TIMES
+----------------------------
+Severity levels and target response times:
+
+  P1 (Critical — full outage):
+    Pro: First response within 1 hour. Resolution target: 4 hours.
+    Enterprise: First response within 15 minutes. Resolution target: 2 hours.
+
+  P2 (High — major feature degraded):
+    Pro: First response within 4 hours. Resolution target: 24 hours.
+    Enterprise: First response within 1 hour. Resolution target: 8 hours.
+
+  P3 (Medium — minor feature degraded):
+    Pro: First response within 1 business day.
+    Enterprise: First response within 4 hours.
+
+  P4 (Low — cosmetic or minor issue):
+    All plans: Addressed in the next scheduled release.
+
+3. SLA CREDIT POLICY
+---------------------
+If uptime falls below the SLA threshold in any calendar month, eligible customers
+receive service credits:
+
+  Pro Plan:
+    99.0–99.49% uptime → 10% credit of monthly fee
+    95.0–98.99% uptime → 25% credit of monthly fee
+    Below 95.0%        → 50% credit of monthly fee
+
+  Enterprise Plan:
+    Custom credits per signed contract.
+
+Credits are applied to the next invoice automatically. Credits do not carry cash value.
+To claim a credit, submit a request within 30 days of the incident via:
+  Dashboard → Billing → SLA Credit Request
+
+4. PERFORMANCE BENCHMARKS
+---------------------------
+Published performance targets (p99 latency):
+
+  API response time        : < 500 ms
+  Webhook delivery latency : < 2 seconds
+  Data sync interval       : Every 5 minutes (Pro), Real-time (Enterprise)
+  Dashboard load time      : < 3 seconds
+
+5. STATUS PAGE
+--------------
+Monitor live platform status and incident history at: status.example.com
+
+Subscribe to incident notifications:
+  - Email alerts
+  - SMS alerts (Pro/Enterprise)
+  - Slack integration available for Enterprise accounts
+
+6. PLANNED MAINTENANCE WINDOWS
+--------------------------------
+Standard maintenance window (non-Enterprise):
+  Every 2nd Sunday, 02:00–04:00 UTC
+
+Enterprise dedicated maintenance windows can be scheduled on request.
+Contact your account manager to arrange a preferred time slot.
+
+7. DATA BACKUP AND RECOVERY
+-----------------------------
+  Free Plan    : No automated backups.
+  Pro Plan     : Daily backups retained for 7 days. Recovery RTO: 4 hours.
+  Enterprise   : Hourly backups retained for 30 days. Recovery RTO: 1 hour. RPO: 1 hour.
+
+To request a data restoration, email support@example.com with:
+  - Account ID
+  - Data range to restore
+  - Reason for restoration
+
+Note: Data restoration may incur additional charges for Free plan customers.

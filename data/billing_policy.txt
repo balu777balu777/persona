@@ -1,0 +1,92 @@
+BILLING & PAYMENT POLICY
+========================
+Last updated: January 2025
+
+1. SUBSCRIPTION PLANS
+----------------------
+We offer three subscription tiers:
+
+  Free Plan     — $0/month. Includes 100 API calls/min, 5 GB storage, email support.
+  Pro Plan      — $49/month. Includes 1,000 API calls/min, 50 GB storage, priority support.
+  Enterprise    — Custom pricing. Includes unlimited API calls, dedicated infrastructure,
+                  SLA guarantees, and a dedicated account manager.
+
+Annual billing receives a 20% discount compared to monthly billing.
+
+2. PAYMENT METHODS
+-------------------
+Accepted payment methods:
+  - Visa, Mastercard, American Express, Discover
+  - PayPal
+  - ACH bank transfer (Enterprise only)
+  - Wire transfer (Enterprise only, minimum $500)
+
+All payments are processed in USD. International cards may be subject to foreign
+transaction fees imposed by the issuing bank — we do not control these charges.
+
+3. INVOICES AND RECEIPTS
+--------------------------
+Invoices are auto-generated on the first day of each billing cycle and emailed to the
+registered billing address. You can download past invoices at any time from:
+  Dashboard → Billing → Invoice History
+
+Invoices are retained for 7 years in compliance with accounting regulations.
+
+4. FAILED PAYMENTS
+-------------------
+If a payment fails:
+  - Day 1 of failure: Automated retry and email notification sent.
+  - Day 3: Second retry. Account downgraded to read-only mode.
+  - Day 7: Third and final retry. Account suspended if payment is still outstanding.
+  - Day 14: Account data scheduled for deletion (30-day grace period applies).
+
+To update your payment method, go to: Dashboard → Billing → Payment Methods → Update Card.
+
+5. REFUND POLICY
+-----------------
+Refund eligibility:
+  - Monthly subscriptions: Refunds are NOT issued for partial months already consumed.
+  - Annual subscriptions: Pro-rated refunds are available within the first 30 days of
+    purchase. After 30 days, no refunds are issued on annual plans.
+  - Duplicate charges: Duplicate charges are refunded in full within 5–7 business days
+    upon verification. Contact billing@support.example.com with the transaction IDs.
+  - Service outages: If platform uptime falls below 99.5% SLA in a given month,
+    affected Pro/Enterprise customers receive a credit equal to 10x the downtime hours.
+
+To request a refund, email billing@support.example.com with:
+  - Your account email
+  - Invoice number
+  - Reason for refund request
+
+Refund processing time: 5–10 business days after approval.
+
+6. PLAN UPGRADES AND DOWNGRADES
+---------------------------------
+  - Upgrades: Effective immediately. You are charged a pro-rated amount for the remainder
+    of the current billing period.
+  - Downgrades: Effective at the start of the next billing cycle. You retain current plan
+    features until then.
+  - Cancellations: Cancel anytime from Dashboard → Billing → Cancel Subscription.
+    Cancellation takes effect at the end of the current billing period.
+
+7. TAXES
+---------
+Customers in the United States may be subject to state and local sales tax.
+EU customers are subject to VAT based on their country of residence.
+VAT-registered businesses can provide their VAT ID under Dashboard → Billing → Tax Settings
+to receive tax-exempt invoices.
+
+8. ENTERPRISE BILLING
+-----------------------
+Enterprise customers receive:
+  - Custom invoicing with net-30 or net-60 payment terms.
+  - Purchase order (PO) support.
+  - Dedicated billing contact: enterprise-billing@support.example.com
+
+9. DISPUTES
+------------
+For billing disputes, contact us at billing@support.example.com within 60 days of the
+charge. Disputes older than 60 days cannot be processed.
+
+If you believe you have been charged in error, do NOT initiate a chargeback with your
+bank before contacting us — chargebacks may result in immediate account suspension.
